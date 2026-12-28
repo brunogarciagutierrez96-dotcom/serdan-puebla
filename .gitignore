@@ -1,0 +1,22 @@
+# Large media and archives
+*.zip
+*.mp4
+*.mov
+*.avi
+WhatsApp Video*.mp4
+
+# Temporary and operating-system files
+*.tmp
+*.temp
+*.log
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.py[cod]
+
+# Local tooling output
+node_modules/
+.netlify/
